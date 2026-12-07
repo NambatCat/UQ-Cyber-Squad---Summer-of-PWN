@@ -1,4 +1,4 @@
-# Session 1 - Buffer overflow, ret2win
+# Session 2 - Buffer overflow, ret2win
 The first session of Summer of PWN, focused on how to read the size of a buffer in Binary Ninja, how buffer overflows work, and how to use pwntools to easily solve ret2win challenges.
 
 ## Relevant Links
