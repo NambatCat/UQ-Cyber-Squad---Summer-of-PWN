@@ -21,10 +21,13 @@ int main(void) {
   seed = rand();
   strcpy(password, passwords[seed % 10]);
 
-  printf("Password: ");
+  printf("Input the password: ");
   fgets(buf, 20, stdin);
 
+  printf("-----\nBuffer  : %sPassword: %s\n", buf, password);
+
   if (strncmp(buf, password, 9) == 0) {
+    printf("Challenge solved!");
     execve("/bin/sh", NULL, NULL);
   } else {
     printf("Incorrect password! Better luck next time\n");

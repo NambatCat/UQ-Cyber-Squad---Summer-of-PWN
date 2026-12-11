@@ -7,3 +7,7 @@ Video link:
 https://gym.uqcybersquad.org/challenges#authenticator-62
 
 https://gym.uqcybersquad.org/challenges#hello-63
+
+https://alpacahack.com/challenges/simpleoverflow
+
+https://alpacahack.com/challenges/simpleoverwrite

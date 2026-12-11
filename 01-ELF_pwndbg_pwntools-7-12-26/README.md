@@ -4,7 +4,7 @@ The first session of Summer of PWN, focused on introducing initial Reverse Engin
 Jayden just write some stuff here.
 
 ## Relevant Links
-Video link:
+Video link: https://youtu.be/jDTYujJE8fg
 
 https://binary.ninja/free/
 
