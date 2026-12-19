@@ -2,7 +2,7 @@
 The second session of Summer of PWN, focused on how to read the size of a buffer in Binary Ninja, how buffer overflows work, and how to use pwntools to easily solve ret2win challenges.
 
 ## Relevant Links
-Video link:
+Video link: https://youtu.be/8onO5oJNU0I
 
 https://gym.uqcybersquad.org/challenges#authenticator-62
 
